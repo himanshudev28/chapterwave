@@ -11,6 +11,10 @@
 
 [Live Demo](https://inkwell-spark-64.lovable.app/) · [Workflow](#workflow) · [Features](#features) · [Tech Stack](#tech-stack) · [Getting Started](#getting-started)
 
+<br>
+
+<img src="docs/banner.jpg" width="840" alt="ChapterWave — AI-Powered eBook Writing Platform">
+
 </div>
 
 ---
