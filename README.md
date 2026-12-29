@@ -1,26 +1,31 @@
+<div align="center">
+
 # 📚 ChapterWave
 
-An AI-powered SaaS platform that helps authors, writers, and content creators plan, write, manage, and publish books efficiently.
+**AI-powered eBook writing platform — draft with AI, organize chapters, track progress, and export cleanly.**
 
-ChapterWave combines AI-assisted writing, chapter organization, analytics, and multi-format export tools into a single productivity platform, enabling users to transform ideas into professionally structured eBooks.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-inkwell--spark--64.lovable.app-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://inkwell-spark-64.lovable.app/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-## 🌐 Live Demo
+[Live Demo](https://inkwell-spark-64.lovable.app/) · [Workflow](#workflow) · [Features](#features) · [Tech Stack](#tech-stack) · [Getting Started](#getting-started)
 
-🔗 https://inkwell-spark-64.lovable.app/
-
----
-
-## 📖 Overview
-
-ChapterWave is a modern book-writing and publishing platform built for authors who want a streamlined workflow from idea generation to final publication.
-
-The platform provides intelligent writing assistance, chapter management tools, real-time analytics, and export capabilities, helping writers stay productive and organized throughout the creative process.
-
-Whether you're writing novels, educational content, research material, or digital publications, ChapterWave offers a complete toolkit to manage your writing journey.
+</div>
 
 ---
 
-## ✨ Features
+## Workflow
+
+```mermaid
+flowchart LR
+    I["Book Idea & Outline"] --> AI["AI Drafting Assistant"]
+    AI --> ED["Markdown & Chapter Manager"]
+    ED --> AN["Writing Analytics Dashboard"]
+    AN --> EX["PDF & Multi-Format Export"]
+```
+
+## Features
 
 ### ✍️ AI-Powered Writing
 
@@ -63,7 +68,23 @@ Whether you're writing novels, educational content, research material, or digita
 
 ---
 
-## 🛠️ Tech Stack
+## Getting Started
+
+```bash
+git clone https://github.com/himanshudev28/chapterwave.git
+cd chapterwave
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+<details>
+<summary><b>Tech stack details</b></summary>
 
 ### Frontend
 
@@ -104,7 +125,10 @@ Whether you're writing novels, educational content, research material, or digita
 
 ---
 
-## 📂 Project Structure
+</details>
+
+<details>
+<summary><b>Project structure</b></summary>
 
 ```bash
 src/
@@ -128,42 +152,12 @@ src/
 
 ---
 
-## 🚀 Getting Started
+</details>
 
-### Clone the Repository
+<details>
+<summary><b>Key highlights & roadmap</b></summary>
 
-```bash
-git clone https://github.com/himanshudev28/chapterwave.git
-```
-
-### Navigate to Project
-
-```bash
-cd chapterwave
-```
-
-### Install Dependencies
-
-```bash
-npm install
-```
-
-### Start Development Server
-
-```bash
-npm run dev
-```
-
-### Build for Production
-
-```bash
-npm run build
-```
-
----
-
-## 🎯 Key Highlights
-
+### Key Highlights
 - AI-powered eBook authoring platform
 - Complete writing and publishing workflow
 - Drag-and-drop chapter organization
@@ -174,8 +168,7 @@ npm run build
 
 ---
 
-## 🔮 Future Enhancements
-
+### Future Enhancements
 - Advanced AI writing assistant
 - Collaborative writing workspaces
 - AI-generated book covers
@@ -186,24 +179,12 @@ npm run build
 
 ---
 
-## 👨‍💻 Author
-
-**Himanshu Singh**
-
-- GitHub: https://github.com/himanshudev28
-
-- LinkedIn: https://www.linkedin.com/in/himanshu2807/
+</details>
 
 ---
 
-## ⭐ Support
+<div align="center">
 
-If you found this project useful, consider giving it a star on GitHub.
+Built by **[Himanshu Singh](https://github.com/himanshudev28)** · [Live Demo](https://inkwell-spark-64.lovable.app/)
 
-⭐ Star this repository to support the project.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
+</div>
