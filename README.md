@@ -133,13 +133,13 @@ src/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/DarkDevil-x/inkwell-spark-64.git
+git clone https://github.com/himanshudev28/chapterwave.git
 ```
 
 ### Navigate to Project
 
 ```bash
-cd inkwell-spark-64
+cd chapterwave
 ```
 
 ### Install Dependencies
@@ -190,7 +190,7 @@ npm run build
 
 **Himanshu Singh**
 
-- GitHub: https://github.com/DarkDevil-x
+- GitHub: https://github.com/himanshudev28
 
 - LinkedIn: https://www.linkedin.com/in/himanshu2807/
 
